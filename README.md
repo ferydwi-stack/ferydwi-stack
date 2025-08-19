@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👋 Halo, Fery Dwi Ramadhi<br><br>🎓 Mahasiswa Informatika (IF22C) - NPM 23312086  <br>💻 Fullstack Developer | Mobile & Web <br>🎸 Hobi: Main Gitar & Ngulik Teknologi
+# 👋 Halo, Fery Dwi Ramadhi<br><br>🎓 Mahasiswa Informatika <br>💻 Fullstack Developer | Mobile & Web <br>🎸 Hobi: Main Gitar & Ngulik Teknologi
 
 
 # 💻 Tech Stack:
